@@ -24,7 +24,7 @@ export default function AuthChoice() {
                             Login
                         </Button>
 
-                        <Button className="w-full h-9 text-sm" variant="outline" onClick={() => navigate("/register")}>
+                        <Button className="w-full h-9 text-sm" variant="outline" onClick={() => navigate("/usuarios/register")}>
                             Cadastre-se
                         </Button>
 

@@ -57,7 +57,6 @@ export default function UsuarioCreatePage() {
         file: file ?? undefined
       })
 
-      alert("Usuário criado com sucesso!")
       navigate(`/perfil/${response.id}`)
 
     } catch {
