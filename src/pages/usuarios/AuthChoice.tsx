@@ -28,6 +28,10 @@ export default function AuthChoice() {
                             Cadastre-se
                         </Button>
 
+                        <Button className="w-full h-9 text-sm" variant="secondary" onClick={() => navigate("/perfil/550e8400-e29b-41d4-a716-446655440002")}>
+                            Meu Perfil (Admin)
+                        </Button>
+
                     </CardContent>
                 </Card>
 

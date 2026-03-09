@@ -1,8 +1,10 @@
 import { useState } from "react"
 import { Eye, EyeOff, Upload } from "lucide-react"
 import { UsuarioService } from "@/core/login.service"
+import { useNavigate } from "react-router-dom"
 
 export default function UsuarioCreatePage() {
+  const navigate = useNavigate()
 
   const [nomeCompleto, setNomeCompleto] = useState("")
   const [email, setEmail] = useState("")
@@ -48,7 +50,7 @@ export default function UsuarioCreatePage() {
     try {
       setLoading(true)
 
-      await UsuarioService.criar({
+      const response = await UsuarioService.criar({
         nomeCompleto,
         email,
         senha,
@@ -56,6 +58,7 @@ export default function UsuarioCreatePage() {
       })
 
       alert("Usuário criado com sucesso!")
+      navigate(`/perfil/${response.id}`)
 
     } catch {
       setError("Erro ao criar usuário.")

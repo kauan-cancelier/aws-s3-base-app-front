@@ -8,7 +8,7 @@ export interface UsuarioDto {
   id: string
   nomeCompleto: string
   email: string
-  fotoKey: string
+  fotoKey?: string
 }
 
 export interface CreateUsuarioDTO {
